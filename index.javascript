@@ -1,2 +1,2 @@
-This is a javscript code
-for facenbook project
+This is a javascript code
+for facebook project
